@@ -1,0 +1,13 @@
+# Flutter
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Go
+*.exe
+.env
+
+# OS
+.DS_Store
+Thumbs.db
